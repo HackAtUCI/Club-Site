@@ -59,7 +59,7 @@ export default function InterestSection() {
 							rel="noreferrer"
 							className="flex items-center gap-3 hover:opacity-80 transition-opacity"
 						>
-							<FaDiscord className="h-14 w-14 sm:h-16 sm:w-16"/>
+							<FaDiscord className="h-14 w-14 sm:h-16 sm:w-16" />
 							<span className="text-black text-sm sm:text-base font-bold underline">
 								Discord Invite
 							</span>
@@ -71,21 +71,11 @@ export default function InterestSection() {
 							rel="noreferrer"
 							className="flex items-center gap-3 hover:opacity-80 transition-opacity"
 						>
-							<FaInstagram className="h-14 w-14 sm:h-16 sm:w-16"/>
+							<FaInstagram className="h-14 w-14 sm:h-16 sm:w-16" />
 							<span className="text-black text-sm sm:text-base font-bold underline">
 								@HackatUCI
 							</span>
 						</a>
-					</div>
-
-					<div className="mt-8 flex w-full max-w-[430px] flex-col gap-4">
-						<PrimaryFormButton href="https://forms.gle/9fSvj1xJbLjbQUeR7">
-							Interest form for IrvineHacks Mentors
-						</PrimaryFormButton>
-
-						<PrimaryFormButton href="https://docs.google.com/forms/d/e/1FAIpQLSeNMEMm1cEB7SD2RJ0t4GDshP57WrOxB5E7utgIxPhD_3BdUQ/viewform">
-							Interest form for IrvineHacks Judging
-						</PrimaryFormButton>
 					</div>
 				</div>
 			</motion.div>
