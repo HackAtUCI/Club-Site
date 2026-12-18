@@ -2,25 +2,6 @@ import { motion } from "framer-motion";
 
 import { FaInstagram, FaDiscord } from "react-icons/fa";
 
-function PrimaryFormButton({
-	href,
-	children,
-}: {
-	href: string;
-	children: React.ReactNode;
-}) {
-	return (
-		<a
-			href={href}
-			target="_blank"
-			rel="noreferrer"
-			className="w-full rounded-full gunmetal-gradient px-6 py-3 text-center text-white text-base sm:text-lg md:text-xl font-medium tracking-wide transition-transform duration-200 hover:scale-[1.02]"
-		>
-			{children}
-		</a>
-	);
-}
-
 export default function InterestSection() {
 	return (
 		<section className="px-6 md:px-10 py-6 md:pb-32">
